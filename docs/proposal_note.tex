@@ -1,0 +1,45 @@
+﻿\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\geometry{margin=2.5cm}
+
+\title{Proposition de stage M2\\LLMs + MCDM (AHP) pour la prise de decision et l'interpretabilite}
+\author{Candidat : Yssin}
+\date{Janvier 2026}
+
+\begin{document}
+\maketitle
+
+\section*{Contexte}
+Les grands modeles de langage (LLMs) permettent d'extraire des criteres de decision et des arguments depuis des sources textuelles. Les methodes MCDM, notamment l'AHP (Analytic Hierarchy Process), offrent un cadre transparent pour la ponderation des criteres et la justification des choix.
+
+\section*{Objectif}
+Construire un pipeline interpretable combinant extraction par LLM et aggregation par AHP afin d'assister des decisions multi-criteres. L'enjeu principal est de garantir la coherence des jugements et la tracabilite des explications.
+
+\section*{Methodologie}
+\begin{enumerate}
+  \item Definition du probleme et des criteres avec un LLM assiste par un guide de questionnement.
+  \item Construction des matrices de comparaison par paires avec contraintes de coherence.
+  \item Calcul des priorites et du ratio de coherence.
+  \item Evaluation sur des jeux de decisions realistes (ex. selection de trajectoires, choix de capteurs, planification).
+\end{enumerate}
+
+\section*{Livrables}
+\begin{itemize}
+  \item Code AHP interpretable et tests unitaires.
+  \item Notebook de demonstration.
+  \item Note de synthese et schema du pipeline.
+\end{itemize}
+
+\section*{Schema du pipeline}
+\begin{center}
+\includegraphics[width=0.9\linewidth]{diagram.png}
+\end{center}
+
+\section*{Impact}
+Le stage vise a produire un module decisionnel transparent et justifiable, re-utilisable dans des contextes aero/robotique (AERODS) tout en ouvrant la voie a une integration controlee des LLMs.
+
+\end{document}
