@@ -1,5 +1,8 @@
-﻿flowchart LR
-  A[Sources textuelles] --> B[LLM : extraction de criteres]
-  B --> C[Guidage des comparaisons]
-  C --> D[AHP : poids + coherence]
-  D --> E[Decision finale + explications]
+flowchart LR
+  A[Faits / Scenario] --> B[Prompt structure]
+  B --> C[LLM]
+  C --> D[Extraction JSON]
+  D --> E[AHP (poids + CR)]
+  E --> F[Ranking]
+  F --> G[Justification]
+  G --> H[Rapport]

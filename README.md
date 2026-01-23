@@ -25,6 +25,30 @@ Les LLM sont puissants mais souvent opaques, ce qui pose probleme pour les decis
 - Extraction : criteres + poids + justifications locales.
 - AHP : matrices, vecteur propre, coherence (CR) et alerte en cas d'incoherence.
 
+## Diagramme du pipeline (Mermaid)
+Le fichier source est dans `docs/diagram.mmd`.
+
+```mermaid
+flowchart LR
+  A[Faits / Scenario] --> B[Prompt structure]
+  B --> C[LLM]
+  C --> D[Extraction JSON]
+  D --> E[AHP (poids + CR)]
+  E --> F[Ranking]
+  F --> G[Justification]
+  G --> H[Rapport]
+```
+
+## Exporter le diagramme en PNG (mermaid-cli)
+```bash
+# Option 1: installation globale
+npm install -g @mermaid-js/mermaid-cli
+mmdc -i docs/diagram.mmd -o assets/diagram.png
+
+# Option 2: sans installation globale
+npx -y @mermaid-js/mermaid-cli -i docs/diagram.mmd -o assets/diagram.png
+```
+
 ## Indicateurs d'evaluation
 - Coherence AHP (CR) : mesure de la rationalite interne des jugements.
 - Stabilite : variabilite des poids quand on re-prompt ou qu'on perturbe legerement les criteres.
