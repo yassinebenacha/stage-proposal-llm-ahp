@@ -33,7 +33,7 @@ flowchart LR
   A[Faits / Scenario] --> B[Prompt structure]
   B --> C[LLM]
   C --> D[Extraction JSON]
-  D --> E[AHP (poids + CR)]
+  D --> E[AHP: poids et CR]
   E --> F[Ranking]
   F --> G[Justification]
   G --> H[Rapport]
