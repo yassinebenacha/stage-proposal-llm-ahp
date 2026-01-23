@@ -103,6 +103,6 @@ stage-proposal-llm-ahp/
 - Ce depot est une preuve de concept pour candidature, pas un produit industrialise.
 
 ## Lien vers CV / LinkedIn / GitHub
-- CV : `Yassine-Ben-Acha-2.pdf`
+- CV : [Yassine-Ben-Acha-2.pdf](Yassine-Ben-Acha-2.pdf)
 - LinkedIn : [yassine-ben-acha-64332b248](https://www.linkedin.com/in/yassine-ben-acha-64332b248/)
 - GitHub : [yassinebenacha](https://github.com/yassinebenacha)
