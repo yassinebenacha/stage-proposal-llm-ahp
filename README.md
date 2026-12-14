@@ -1,5 +1,8 @@
 # stage-proposal-llm-ahp
 
+[![CI](https://github.com/yassinebenacha/stage-proposal-llm-ahp/actions/workflows/ci.yml/badge.svg)](https://github.com/yassinebenacha/stage-proposal-llm-ahp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Preuve de concept pour une candidature de stage : combiner LLM + AHP afin d'apporter une structure decisionnelle interpretable a des choix a haut risque.
 
 ## Quick summary (English)
@@ -73,11 +76,20 @@ pip install -r requirements.txt
 python -m src.evaluation
 ```
 
+## Lancer les tests
+```bash
+pip install pytest
+python -m pytest
+```
+Les tests (`tests/`) couvrent le calcul AHP (matrices de comparaison, vecteur de priorites, ratio de coherence, score final) et la demo de bout en bout avec le `llm_stub`. La CI GitHub Actions les execute sur Python 3.9 a 3.13 a chaque push.
+
 ## Structure du repo
 ```text
 stage-proposal-llm-ahp/
 |-- assets/               # ressources visuelles
-|-- docs/                 # note LaTeX + schema mermaid
+|-- .github/workflows/    # CI (tests sur Python 3.9-3.13)
+|-- docs/                 # note LaTeX, schema mermaid, CV
+|   |-- Yassine-Ben-Acha-2.pdf
 |   |-- diagram.mmd
 |   `-- proposal_note.tex
 |-- notebooks/            # notebooks de demo
@@ -89,6 +101,8 @@ stage-proposal-llm-ahp/
 |   |-- evaluation.py
 |   |-- llm_stub.py
 |   `-- utils.py
+|-- tests/                # tests pytest
+|-- pytest.ini
 |-- requirements.txt
 `-- README.md
 ```
@@ -103,6 +117,6 @@ stage-proposal-llm-ahp/
 - Ce depot est une preuve de concept pour candidature, pas un produit industrialise.
 
 ## Lien vers CV / LinkedIn / GitHub
-- CV : [Yassine-Ben-Acha-2.pdf](Yassine-Ben-Acha-2.pdf)
+- CV : [docs/Yassine-Ben-Acha-2.pdf](docs/Yassine-Ben-Acha-2.pdf)
 - LinkedIn : [yassine-ben-acha-64332b248](https://www.linkedin.com/in/yassine-ben-acha-64332b248/)
 - GitHub : [yassinebenacha](https://github.com/yassinebenacha)
