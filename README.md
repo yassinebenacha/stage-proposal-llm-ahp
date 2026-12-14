@@ -81,13 +81,13 @@ python -m src.evaluation
 pip install pytest
 python -m pytest
 ```
-Les tests (`tests/`) couvrent le calcul AHP (matrices de comparaison, vecteur de priorites, ratio de coherence, score final) et la demo de bout en bout avec le `llm_stub`. La CI GitHub Actions les execute sur Python 3.9 a 3.13 a chaque push.
+Les tests (`tests/`) couvrent le calcul AHP (matrices de comparaison, vecteur de priorites, ratio de coherence, score final) et la demo de bout en bout avec le `llm_stub`. La CI GitHub Actions les execute sur Python 3.10 a 3.13 a chaque push.
 
 ## Structure du repo
 ```text
 stage-proposal-llm-ahp/
 |-- assets/               # ressources visuelles
-|-- .github/workflows/    # CI (tests sur Python 3.9-3.13)
+|-- .github/workflows/    # CI (tests sur Python 3.10-3.13)
 |-- docs/                 # note LaTeX, schema mermaid, CV
 |   |-- Yassine-Ben-Acha-2.pdf
 |   |-- diagram.mmd
